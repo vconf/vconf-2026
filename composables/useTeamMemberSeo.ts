@@ -6,6 +6,8 @@ type TeamMemberSeoInput = TeamMember | null | undefined
 export interface UseTeamMemberSeoOptions {
   /** 沒有指定成員時（團隊列表本身）的標題 */
   fallbackTitle?: string
+  /** 沒有成員資料（列表頁）時的描述，未指定則用全站描述 */
+  fallbackDescription?: string
   robots?: string
 }
 
@@ -19,7 +21,7 @@ export function useTeamMemberSeo(
   options: UseTeamMemberSeoOptions = {},
 ) {
   const seo = computed(() =>
-    buildTeamMemberSeo(toValue(member), { fallbackTitle: options.fallbackTitle }),
+    buildTeamMemberSeo(toValue(member), { fallbackTitle: options.fallbackTitle, fallbackDescription: options.fallbackDescription }),
   )
 
   useSeoMeta({

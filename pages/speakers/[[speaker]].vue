@@ -31,7 +31,11 @@ if (speakerId.value && !activeSpeaker.value)
 
 useSpeakerSeo(activeSpeaker, {
   type: 'speakers',
-  fallback: { title: '講者介紹' },
+  fallback: {
+    title: '講者介紹',
+    description:
+      'v-conf Taiwan 2026 六位講者：Evan You、SerKo、Hunter Liu、kuku、Ray、Kuro Hsu 的介紹、講題與議程摘要。',
+  },
 })
 
 const visible = ref(false)

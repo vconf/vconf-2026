@@ -74,7 +74,7 @@ export const teamRoutes: string[] = readContentFiles('team', '.yml')
  * 講者或成員資料有實質更新時，改這幾個日期。
  */
 const speakerLastmod = '2026-08-16'
-const agendaLastmod = '2026-08-31'
+const agendaLastmod = '2026-12-21'
 const teamLastmod = '2026-08-24'
 const contentRoutePriority = 0.8 as const
 

@@ -36,14 +36,14 @@ export const sitemap = {
   ],
   urls: [
     // 核心頁面
-    { loc: '/', priority: 1, lastmod: '2026-08-24' },
+    { loc: '/', priority: 1, lastmod: '2026-12-21' },
 
     // 主要內容頁面
     { loc: '/about', priority: 0.9, lastmod: '2026-07-24' },
-    { loc: '/agenda', priority: 0.9, lastmod: '2026-08-31' },
+    { loc: '/agenda', priority: 0.9, lastmod: '2026-12-21' },
     { loc: '/sponsors', priority: 0.9, lastmod: '2026-07-24' },
-    { loc: '/speakers', priority: 0.9, lastmod: '2026-08-16' },
-    { loc: '/team', priority: 0.9, lastmod: '2026-08-24' },
+    { loc: '/speakers', priority: 0.9, lastmod: '2026-12-21' },
+    { loc: '/team', priority: 0.9, lastmod: '2026-12-21' },
 
     // 議程（/agenda/[talkSlug]）、講者介紹（/speakers/[talkSlug]）與籌備團隊（/team/[slug]）三組彈窗式路由，
     // 由 config/content-routes.ts 依 content 檔案產生，在 nuxt.config 併入 urls；

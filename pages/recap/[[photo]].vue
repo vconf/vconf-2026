@@ -8,9 +8,10 @@ import {
   RECAP_BASE_PATH,
   recapPhotos,
 } from '~/config/recap'
+import { absoluteUrl } from '~/config/seo.config'
 
 const RECAP_DESCRIPTION
-  = 'v-conf Taiwan 2026 活動現場花絮，記錄議程、講者與參與者在會場的每一刻'
+  = 'v-conf Taiwan 2026 活動當天的現場花絮：六位講者的分享、全場大合照、籌備團隊與與會者交流的每一刻'
 
 const route = useRoute()
 const lenis = useLenis()
@@ -57,6 +58,22 @@ useSeoMeta({
       ? `${activePhoto.value.alt}｜${RECAP_DESCRIPTION}`
       : RECAP_DESCRIPTION,
 })
+
+// 分享單張照片時，預覽圖用那張照片而不是全站的活動主視覺；列表頁維持全站預設
+if (activePhoto.value) {
+  const photo = activePhoto.value
+
+  useSeoMeta({
+    ogImage: absoluteUrl(photo.src),
+    ogImageAlt: photo.alt,
+    ogImageWidth: photo.width,
+    ogImageHeight: photo.height,
+    ogImageType: 'image/jpeg',
+    // app.vue 把 twitterImage 寫死成全站主視覺，不跟著 ogImage 走，要一起覆寫
+    twitterImage: absoluteUrl(photo.src),
+    twitterImageAlt: photo.alt,
+  })
+}
 
 const visible = ref(false)
 const closeRequested = ref(false)
