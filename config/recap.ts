@@ -121,10 +121,10 @@ export const recapPhotoRoutes: string[] = recapPhotos.map(
 
 /** 併進 config/seo.config.ts 的 sitemap.urls（在 nuxt.config 組合） */
 export const recapSitemapUrls = [
-  { loc: '/recap', priority: 0.7, lastmod: recapLastmod },
+  { loc: '/recap', priority: 0.7 as const, lastmod: recapLastmod },
   ...recapPhotoRoutes.map(loc => ({
     loc,
-    priority: 0.5,
+    priority: 0.5 as const,
     lastmod: recapLastmod,
   })),
 ]

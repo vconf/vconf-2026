@@ -124,7 +124,11 @@ export function buildSpeakerSeo(
     ?? (options.type === 'agenda'
       ? `${speaker.name}｜${speaker.topic}`
       : speaker.name)
-  const description = override.description ?? toSingleLine(speaker.speakerInfo)
+  // 議程頁講的是這場議程，講者頁講的是這個人；兩邊共用講者簡介會讓同一段描述出現在兩個網址
+  const description = override.description
+    ?? (options.type === 'agenda' && speaker.topic
+      ? `${speaker.name} 在 v-conf Taiwan 2026 分享「${speaker.topic}」（2026/10/17 ${speaker.startTime}–${speaker.endTime}），議程介紹、簡報與共筆連結都在這裡。`
+      : toSingleLine(speaker.speakerInfo))
   const ogUrl = absoluteUrl(options.path)
   const ogImage = override.ogImage ? absoluteUrl(override.ogImage) : siteImage.url
   const ogImageAlt = override.ogImageAlt ?? speaker.name
@@ -272,13 +276,13 @@ function buildTeamPersonNode(member: TeamMember) {
  */
 export function buildTeamMemberSeo(
   member: TeamMember | null | undefined,
-  options: { fallbackTitle?: string } = {},
+  options: { fallbackTitle?: string, fallbackDescription?: string } = {},
 ): TeamMemberSeoResult {
   if (!member) {
     return {
       title: options.fallbackTitle ?? site.name,
-      description: site.description,
-      pageDescription: site.description,
+      description: options.fallbackDescription ?? site.description,
+      pageDescription: options.fallbackDescription ?? site.description,
       ogTitle: site.name,
       ogUrl: absoluteUrl('team'),
       schema: [],

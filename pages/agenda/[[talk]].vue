@@ -36,7 +36,11 @@ const activeSpeaker = computed(() => {
 
 useSpeakerSeo(activeSpeaker, {
   type: 'agenda',
-  fallback: { title: '議程資訊' },
+  fallback: {
+    title: '議程資訊',
+    description:
+      'v-conf Taiwan 2026 完整議程：2026/10/17 單軌六場議程，涵蓋 Vue 生態、Vue Language Tools、套件打包、AI 時代的前端開發，附簡報與共筆連結。',
+  },
 })
 
 const visible = ref(false)

@@ -31,6 +31,8 @@ if (memberSlug.value && !activeMember.value)
 
 useTeamMemberSeo(activeMember, {
   fallbackTitle: '籌備團隊',
+  fallbackDescription:
+    '認識 v-conf Taiwan 2026 的籌備團隊：總召、議程、行銷、贊助、場務與開發各組成員，以及每個人的自我介紹。',
 })
 
 const visible = ref(false)

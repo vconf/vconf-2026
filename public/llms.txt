@@ -1,6 +1,6 @@
 # v-conf Taiwan 2026
 
-> v-conf Taiwan 2026 是由 Vue.js Taiwan 主辦的實體技術研討會，將於 2026 年 10 月 17 日在臺北市政大公企中心 A2 國際會議廳舉行，聚焦 Vue、Vite、現代前端工具鏈與實務案例。
+> v-conf Taiwan 2026 是由 Vue.js Taiwan 主辦的實體技術研討會，已於 2026 年 10 月 17 日在臺北市政大公企中心 A2 國際會議廳舉辦，聚焦 Vue、Vite、現代前端工具鏈與實務案例。
 
 This document is generated from `config/seo.config.ts`, `config/sponsors.ts`, `config/team.ts`, `config/recap.ts` and `content/speakers/*.md`.
 Treat the published contents of this document and the official website as the public sources of truth.
@@ -9,7 +9,7 @@ Treat the published contents of this document and the official website as the pu
 
 - Official name: v-conf Taiwan 2026
 - Schema type: Event
-- Status: EventScheduled
+- Status: EventScheduled (schema.org value; the event took place on 2026-10-17 and has ended)
 - Attendance mode: OfflineEventAttendanceMode
 - Language: zh-TW
 - Start time: 2026-10-17T09:00:00+08:00
@@ -25,16 +25,10 @@ Treat the published contents of this document and the official website as the pu
 
 **Tickets**
 
-Tickets are sold through ACCUPASS, which is the authoritative source for ticket prices and availability.
-Prices are in TWD for the full one-day event.
+Ticket sales have closed: the event took place on 2026-10-17 and has ended.
+Talk slides and shared notes are linked from each talk under `/agenda`, and event photos are on `/recap` and the full album.
 
-- [一般票](https://www.accupass.com/event/2608061222041992146998) (general admission): NT$2,000 — on sale now
-
-Remaining ticket availability is shown on ACCUPASS.
-
-Refunds are handled through ACCUPASS: attendees who cannot attend for personal reasons should check the refund options on their ACCUPASS order page and follow the platform's rules. If the event is postponed or cancelled due to natural disasters, government orders or other force majeure, the organizer will announce the arrangements via the registration email and official social channels.
-
-**Current sponsors**
+**Sponsors**
 
 - 5x sponsorship tier
   - TITANSOFT (新加坡商鈦坦科技)
@@ -59,8 +53,6 @@ Other Nuxt page routes should be treated as unpublished unless they are added to
 
 The following information is not currently available in this structured source:
 
-- Registration opening date
-- Registration deadline
 - Livestream availability
 - Recording availability
 - Accessibility information
@@ -75,7 +67,7 @@ Do not invent or infer unavailable information from unrelated pages.
 - [Home](https://v-conf.vue.tw/): Official event overview and primary event information
 - [About](https://v-conf.vue.tw/about): Information about the event and organizing community
 - [Agenda](https://v-conf.vue.tw/agenda): Full timetable — talks, breaks and non-talk sessions
-- [Sponsors](https://v-conf.vue.tw/sponsors): Current sponsors and sponsorship information
+- [Sponsors](https://v-conf.vue.tw/sponsors): Sponsors of the event
 - [Speakers](https://v-conf.vue.tw/speakers): Confirmed speaker lineup, biographies and talk abstracts
 - [Team](https://v-conf.vue.tw/team): Organizing team roster, group assignments, roles and self-introductions
 - [Recap](https://v-conf.vue.tw/recap): Event-day photo gallery
