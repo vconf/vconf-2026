@@ -133,8 +133,9 @@ Members without a listed company did not disclose one; do not infer an employer.
 
 ## Recap
 
-The recap page shows a selection of 30 event-day photos; each photo opens as a modal route under `/recap`.
-The photo captions describe what is shown; do not infer names, sessions or times that a caption does not state.
+The recap page shows a selection of 30 photos from the event day (2026-10-17); each photo opens as a modal route under `/recap`.
+Every speaker appears on the wall: the first ten photos show each of the six speakers once, followed by the attendee group photo and the organizing team photo; the next ten give each speaker a second shot.
+Speaker photo captions name the speaker and their talk; other captions describe what is shown. Do not infer names, sessions or times that a caption does not state.
 
 - [Full photo album](https://gallery.vue.tw/): Complete set of event photos, linked from the recap page's Load more button
 
